@@ -1,0 +1,4 @@
+DATABASE_URL=postgresql://yaso:yaso@localhost:5432/yaso
+API_URL=http://localhost:3000/api/
+
+Shown here because why not, would definitely not be in a real world setting 
